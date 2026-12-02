@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TripRate Privacy Policy / 隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8f8;
+      --card: #ffffff;
+      --text: #141c1d;
+      --muted: #526063;
+      --accent: #0f766e;
+      --border: #e2e8e9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1416;
+        --card: #182023;
+        --text: #e8f0f1;
+        --muted: #9eb0b4;
+        --accent: #4fd1c5;
+        --border: #273438;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 56px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    p, li { color: var(--text); }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 4px;
+    }
+    a { color: var(--accent); }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>TripRate</h1>
+        <div class="meta">Package ID: minium.triprate · Effective Date: 2026-12-02</div>
+      </div>
+      <div class="lang-toggle" role="tablist" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-zh" onclick="setLang('zh')">简体中文</button>
+      </div>
+    </header>
+
+    <main id="content-en">
+      <section class="card">
+        <h2>1. Overview</h2>
+        <p>TripRate is an offline-first travel currency converter and Android home-screen widget. We respect your privacy and built TripRate so that it works without user accounts, advertisements, or behavioral tracking.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. Data We Do Not Collect</h2>
+        <ul>
+          <li>No personal identity information (name, email, phone number, or account credentials).</li>
+          <li>No precise or approximate location data.</li>
+          <li>No advertising identifiers (AD_ID), ad SDKs, or third-party analytics trackers.</li>
+          <li>No access to contacts, photos, camera, microphone, or external storage.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Local On-Device Storage</h2>
+        <p>Your preferred currencies, keypad input, widget style preferences, Pro entitlement cache, and cached exchange-rate tables are stored strictly locally on your device using Android SharedPreferences so TripRate works instantaneously offline.</p>
+      </section>
+
+      <section class="card">
+        <h2>4. Network Requests &amp; Third-Party Services</h2>
+        <ul>
+          <li><strong>Exchange Rate Updates:</strong> TripRate fetches public USD reference exchange-rate tables over HTTPS from <a href="https://www.exchangerate-api.com" rel="noopener noreferrer">Rates By Exchange Rate API</a> (<code>open.er-api.com</code>) with a public CDN fallback on jsDelivr. No personal data is sent in these requests.</li>
+          <li><strong>Google Play Billing:</strong> Optional one-time TripRate Pro purchases and purchase restoration are processed exclusively by Google Play Billing. Payment details are handled directly by Google under Google's Privacy Policy; TripRate never sees or stores your payment card information.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Children's Privacy</h2>
+        <p>TripRate does not knowingly collect any personal information from anyone, including children under 13.</p>
+      </section>
+
+      <section class="card">
+        <h2>6. Changes &amp; Contact</h2>
+        <p>If this Privacy Policy is updated, the effective date above will be revised. For privacy questions or support regarding TripRate, please contact the developer via the support email listed on the TripRate Google Play Store listing.</p>
+      </section>
+    </main>
+
+    <main id="content-zh" class="hidden">
+      <section class="card">
+        <h2>1. 概述</h2>
+        <p>TripRate 是一款坚持离线优先的旅行汇率换算与 Android 桌面小组件应用。我们高度重视您的隐私，TripRate 无需注册账号、不含任何广告，也不进行用户行为追踪。</p>
+      </section>
+
+      <section class="card">
+        <h2>2. 我们不会收集的数据</h2>
+        <ul>
+          <li>不收集任何个人身份信息（如姓名、邮箱、手机号或账号密码）。</li>
+          <li>不收集精确或粗略地理位置信息。</li>
+          <li>不集成广告 SDK，不读取广告标识符（AD_ID），不含第三方埋点分析工具。</li>
+          <li>不申请通讯录、相册、相机、麦克风或外部存储权限。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. 本地设备存储</h2>
+        <p>您选择的目标币种、快捷外币栏、输入金额、小组件样式偏好、Pro 解锁状态缓存以及离线汇率表均仅存储在您的本地设备中，以确保飞行模式或无网络环境下依然可以即时换算。</p>
+      </section>
+
+      <section class="card">
+        <h2>4. 网络请求与第三方服务</h2>
+        <ul>
+          <li><strong>公开汇率刷新：</strong>TripRate 仅通过 HTTPS 从 <a href="https://www.exchangerate-api.com" rel="noopener noreferrer">Rates By Exchange Rate API</a>（<code>open.er-api.com</code>）及 jsDelivr 公共 CDN 备用源拉取公开参考汇率表，请求中不包含任何个人识别信息。</li>
+          <li><strong>Google Play 结算服务：</strong>可选的一次性买断 TripRate Pro 内购及「恢复购买」完全通过 Google Play Billing 完成。付款方式与账单数据均由 Google 依据 Google 隐私权政策直接处理，TripRate 不会接触或保存您的银行卡信息。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. 未成年人隐私</h2>
+        <p>TripRate 不会主动收集任何用户（包括 13 周岁以下儿童）的个人信息。</p>
+      </section>
+
+      <section class="card">
+        <h2>6. 政策更新与联系方式</h2>
+        <p>若本隐私政策未来有更新，我们将同步修改页面顶部的生效日期。如您对 TripRate 的隐私保护或购买恢复有任何疑问，请通过 TripRate 的 Google Play 商店页面所列开发者支持邮箱联系我们。</p>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isZh = lang === 'zh';
+      document.getElementById('content-en').classList.toggle('hidden', isZh);
+      document.getElementById('content-zh').classList.toggle('hidden', !isZh);
+      document.getElementById('btn-en').classList.toggle('active', !isZh);
+      document.getElementById('btn-zh').classList.toggle('active', isZh);
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('zh')) {
+      setLang('zh');
+    }
+  </script>
+</body>
+</html>
